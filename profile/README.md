@@ -7,17 +7,19 @@ We care about systems that people can inspect, reproduce, and control. That mean
 clear trust boundaries, deterministic tests around AI behavior, evidence-backed
 performance claims, and honest documentation of limitations.
 
-## Public projects
+## Projects
 
-- **[Axiomux](https://github.com/jcomlabs/axiomux)** — run one agent across
+Not public at the moment:
+
+- **Axiomux** — run one agent across
   providers, skills, governed memory, fusion strategies, and safe computer-use
   boundaries.
-- **[Window Swap](https://github.com/jcomlabs/window-swap)** — remove a small
+- **Window Swap** — remove a small
   but persistent friction point from snapped-window workflows on Windows.
-- **[Code Hangar](https://github.com/jcomlabs/code-hangar)** — turn scattered
+- **Code Hangar** — turn scattered
   AI coding sessions into safe, reusable local project knowledge, with
   evidence-first review and explicit privacy boundaries.
-- **[MoE Autopilot Studio](https://github.com/jcomlabs/moe-autopilot-studio)** —
+- **MoE Autopilot Studio** —
   a Windows-first evidence lab for measured MoE placement decisions, published
   as the reproducible companion to the broader MoE Autopilot research line.
 
