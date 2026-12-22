@@ -23,6 +23,7 @@ Not public at the moment:
   a Windows-first evidence lab for measured MoE placement decisions, published
   as the reproducible companion to the broader MoE Autopilot research line.
 
-The core MoE Autopilot research repository is being prepared for public release.
+The core MoE Autopilot research repository is public:
+**[moe-autopilot](https://github.com/JigSawPT/moe-autopilot)**.
 
 JCOM Labs is maintained by [JC-OM](https://github.com/JigSawPT) in Portugal.
